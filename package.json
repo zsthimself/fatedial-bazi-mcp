@@ -1,0 +1,58 @@
+{
+  "name": "@fatedial/bazi-mcp",
+  "version": "1.0.0",
+  "description": "FateDial BaZi MCP Server — 6 deterministic Chinese calendar tools (BaZi chart, life K-line, Ziwei, almanac, compatibility, 2027 Tai Sui) for Claude Desktop, Cursor, VS Code, Windsurf, Cline and any MCP client.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "bazi",
+    "bazi-calculator",
+    "four-pillars",
+    "chinese-calendar",
+    "chinese-almanac",
+    "tong-shu",
+    "ziwei",
+    "ziwei-doushu",
+    "tai-sui",
+    "chinese-zodiac",
+    "astrology",
+    "tyme4ts",
+    "claude",
+    "cursor",
+    "ai-tools"
+  ],
+  "homepage": "https://fatedial.com/developers/bazi-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zsthimself/fatedial-bazi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/zsthimself/fatedial-bazi-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "FateDial <support@fatedial.com>",
+  "type": "module",
+  "mcpName": "io.github.zsthimself/fatedial-bazi-mcp",
+  "bin": {
+    "fatedial-bazi-mcp": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

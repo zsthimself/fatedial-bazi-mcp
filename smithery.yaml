@@ -1,0 +1,12 @@
+# Smithery configuration file: https://smithery.ai/docs/build/project-config/smithery-yaml
+# FateDial BaZi MCP Server — 6 deterministic Chinese calendar tools over stdio JSON-RPC 2.0.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@fatedial/bazi-mcp']
+    })

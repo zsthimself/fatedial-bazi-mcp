@@ -1,0 +1,9 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "@fatedial/bazi-mcp",
+  "description": "FateDial BaZi MCP Server — 6 deterministic Chinese calendar tools (BaZi chart, life K-line, Ziwei Doushu, Chinese almanac, BaZi compatibility, 2027 Tai Sui & lucky colors) over stdio JSON-RPC 2.0.",
+  "homepage": "https://fatedial.com/developers/bazi-mcp",
+  "repository": "https://github.com/zsthimself/fatedial-bazi-mcp",
+  "license": "MIT",
+  "maintainers": ["fatedial"]
+}
