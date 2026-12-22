@@ -6,6 +6,8 @@
 [![MCP](https://img.shields.io/badge/MCP-stdio%20JSON--RPC%202.0-2b6cb0.svg)](https://fatedial.com/developers/bazi-mcp)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933.svg)](https://nodejs.org)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zsthimself-fatedial-bazi-mcp-5d4ab26c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zsthimself-fatedial-bazi-mcp-5d4ab26c)
+
 **Deterministic Chinese calendar tools for AI assistants.** `fatedial-bazi-mcp` is a free, MIT-licensed Model Context Protocol (MCP) server that gives Claude Desktop, Cursor, Windsurf, VS Code, Cline and any MCP-compatible client **six calculation-first tools** — Four Pillars (BaZi), life K-line, Ziwei Doushu, Chinese almanac, BaZi compatibility, and 2027 Tai Sui & lucky colors.
 
 Every result is computed locally from the open-source [tyme4ts](https://github.com/6tail/tyme4ts) ephemeris, exact 24 Solar Term boundaries, historical Daylight Saving Time, and the Meeus/NOAA Equation of Time. **The model never guesses a stem, branch, or solar-term date.** No API keys, no accounts, no network calls.
